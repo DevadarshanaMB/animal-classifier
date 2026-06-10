@@ -1,0 +1,14 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  margin-top: 50px;
+}
+
+input {
+  margin: 20px;
+}
+
+#result {
+  font-size: 22px;
+  font-weight: bold;
+}
